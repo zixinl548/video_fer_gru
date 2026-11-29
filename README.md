@@ -25,6 +25,7 @@ The backbone and the GRU direction are set at the top of `src/train_gru.py`
 From the repository root, with the videos in `train/` and `test/`:
 
 ```
+pip install -r requirements.txt
 python src/train_gru.py
 ```
 
